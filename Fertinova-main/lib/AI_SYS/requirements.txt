@@ -1,0 +1,32 @@
+# Fertinova Safety System - Backend Requirements
+# Core dependencies for Mobile App integration
+
+# FastAPI and Server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# Supabase Client
+supabase>=2.0.0
+
+# Machine Learning and Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Text-to-Speech for Audio Alerts
+gtts>=2.3.0
+
+# Data Handling
+json5>=0.9.0
+
+# Optional: For enhanced ML models
+# xgboost>=1.7.0
+# lightgbm>=3.3.0
+
+# Optional: For advanced analytics
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
+
+# Development and Testing
+pytest>=7.0.0

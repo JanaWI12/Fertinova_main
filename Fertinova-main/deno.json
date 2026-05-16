@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "lib": ["deno.window"]
+  },
+  "lint": {
+    "files": {
+      "include": ["send-push-notification/"]
+    }
+  },
+  "fmt": {
+    "files": {
+      "include": ["send-push-notification/"]
+    }
+  },
+  "tasks": {
+    "dev": "deno run --allow-net --allow-env send-push-notification/index.ts"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "419174803715",
+    "project_id": "fertinova-f81c5",
+    "storage_bucket": "fertinova-f81c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:419174803715:android:1e1cf8560dddc6b1e1e136",
+        "android_client_info": {
+          "package_name": "com.example.fertinova"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5lI36EKxgn6wa_WcMY9ze4UVEKK3iDQM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
